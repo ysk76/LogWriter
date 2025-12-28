@@ -1,0 +1,11 @@
+C:\VsCode\LogWriter\LogWriter\bin\Release\net9.0\LogWriter.deps.json
+C:\VsCode\LogWriter\LogWriter\bin\Release\net9.0\LogWriter.dll
+C:\VsCode\LogWriter\LogWriter\bin\Release\net9.0\LogWriter.pdb
+C:\VsCode\LogWriter\LogWriter\obj\Release\net9.0\LogWriter.GeneratedMSBuildEditorConfig.editorconfig
+C:\VsCode\LogWriter\LogWriter\obj\Release\net9.0\LogWriter.AssemblyInfoInputs.cache
+C:\VsCode\LogWriter\LogWriter\obj\Release\net9.0\LogWriter.AssemblyInfo.cs
+C:\VsCode\LogWriter\LogWriter\obj\Release\net9.0\LogWriter.csproj.CoreCompileInputs.cache
+C:\VsCode\LogWriter\LogWriter\obj\Release\net9.0\LogWriter.dll
+C:\VsCode\LogWriter\LogWriter\obj\Release\net9.0\refint\LogWriter.dll
+C:\VsCode\LogWriter\LogWriter\obj\Release\net9.0\LogWriter.pdb
+C:\VsCode\LogWriter\LogWriter\obj\Release\net9.0\ref\LogWriter.dll
