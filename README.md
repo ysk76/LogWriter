@@ -19,6 +19,10 @@ Error(string message)
 エラーログを出力
 引数はログに出力するメッセージを渡す
 
+ver1.1.0追加
+ZipLogger(string systemName)
+ログをzipファイルでデスクトップに作成
+
 
 以上
 
